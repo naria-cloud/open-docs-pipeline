@@ -10,9 +10,14 @@ Use this skill for official documentation or other sitemap-backed static sites w
 the user needs a verifiable local corpus and optional agent post-processing. Do not
 put the entire crawl into context.
 
-1. Before a run, agree on the sitemap URL, collection authority, output directory,
-   target language, post-processing goal, payload JSON shape, quality checks, and
-   publication authority. Use the Python CLI for crawl and source checks.
+1. Start with requirements discovery. Do not make the user design a JSON schema or
+   enumerate every field. Ask about their goal, intended consumer, source scope,
+   target language, quality bar, and publication authority. From those answers and a
+   permitted small source sample, propose the Canonical Source and result payload
+   shapes in plain language, explain why each field is needed, and ask for
+   confirmation before a full crawl or transformation run. Read
+   [requirements discovery](references/requirements-discovery.md) when the user's
+   desired output is incomplete or unspecified.
 2. Inspect a small sample and compare it with the live source before a full crawl.
    The default extractor handles basic static HTML only. Add a source-specific
    extractor and fixtures if source fidelity is insufficient.

@@ -42,10 +42,12 @@ sitemap only after confirming collection authority and the site's crawl policy.
 
 ## What is portable and what is configurable
 
-The file contract is stable and model-vendor neutral. The user decides the contents
-of `payload`: learning material, translations, extraction, classification, or another
-task. Configure the agent prompt to return that payload; the core validates only its
-envelope, coverage, and source references.
+The file contract is stable and model-vendor neutral. Users do not need to invent a
+schema before they begin: the agent should learn the intended use, inspect an
+authorized small sample, propose the `payload` fields and validation rules in plain
+language, and ask for confirmation. `payload` can then hold learning material,
+translations, extraction, classification, or another approved task. The core
+validates its envelope, coverage, and source references.
 
 | Layer | Responsibility |
 | --- | --- |
