@@ -1,0 +1,3 @@
+interface:
+  display_name: "Open Docs Pipeline"
+  short_description: "File-based sitemap documentation pipeline"

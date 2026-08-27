@@ -1,0 +1,8 @@
+{
+  "sourceName": "example-docs",
+  "sitemap": "https://docs.example.com/sitemap.xml",
+  "allowedHost": "docs.example.com",
+  "datasetVersion": "source-v1",
+  "output": "./output",
+  "requestDelaySeconds": 0.25
+}
